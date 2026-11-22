@@ -1,10 +1,8 @@
 # Roberto de la Camara
 
-**Senior Technical Product Manager | AI-Native Transformation & Cloud-Native Network Functions**
+**AI/ML Builder | Network Security, Hopfield Networks & Autonomous Agents**
 
-20+ years leading product strategy in telecom, now focused on the convergence of AI/ML and cloud-native 5G network infrastructure. Defining AI-native transformation strategies for complex Kubernetes-based network functions — embedding ML-driven lifecycle management, AIOps, and intelligent automation into telecom products.
-
-Lifelong AI/ML engagement since my university thesis on Hopfield Neural Networks (1998). I maintain a personal lab and build projects to stay hands-on with the technologies shaping the products I manage.
+Lifelong curiosity for AI/ML since my university thesis on Hopfield Neural Networks (1998). I maintain a self-hosted homelab and build open-source projects to explore machine learning, network security, and agentic systems hands-on.
 
 ---
 
@@ -22,6 +20,7 @@ Three generations of ML-based intrusion detection, each building on the previous
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| **[scikit-hopfield](https://github.com/RobertoDeLaCamara/scikit-hopfield)** | Modern Continuous Hopfield energy estimators for scikit-learn & PyOD: OOD detection (RecLag/SHE), metastable bifurcation clustering, and cross-domain BAM. | `Python` `NumPy` `scikit-learn` `PyOD` |
 | [HopfieldAttention](https://github.com/RobertoDeLaCamara/HopfieldAttention) | From Hopfield Networks to Transformers: 7 articles tracing the mathematical bridge from associative memory to modern attention. Interactive Streamlit demo. | `Python` `Streamlit` `HuggingFace Spaces` |
 | [HopfieldAssigmentProblemSolver](https://github.com/RobertoDeLaCamara/HopfieldAssigmentProblemSolver) | Assignment problem solver using Hopfield networks. Hybrid microservices: Go/Gin API gateway + Python/Flask solver. | `Go` `Python` `Docker` `Nginx` `CI/CD` |
 | [HopfieldSPP](https://github.com/RobertoDeLaCamara/HopfieldSPP) | Shortest path solver via Hopfield network energy minimization. Three model versions scaling to 5000+ nodes with attention mechanisms. | `Python` `TensorFlow` `FastAPI` |
