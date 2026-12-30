@@ -2,7 +2,7 @@
 
 **Learning AI/ML by doing | LLMs from the inside, Hopfield Networks & Agents**
 
-Lifelong curiosity for AI/ML since my university thesis on Hopfield Neural Networks (1998). I maintain a self-hosted homelab and build open-source projects to explore machine learning, network security, and agentic systems hands-on.
+Lifelong curiosity for AI/ML since my university thesis on Hopfield Neural Networks (1998). I keep learning by building: a self-hosted homelab and open-source projects where I experiment with machine learning hands-on, from LLM internals and neural networks to agents.
 
 ---
 
@@ -22,16 +22,6 @@ My self-study path through modern AI/ML, one experiment at a time and in the ope
 
 ---
 
-### Network Security & Intrusion Detection
-
-Three generations of ML-based intrusion detection, each building on the previous. The first two are archived; their engines live on in CNDS:
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[Cognitive-Intrusion-Detection-System](https://github.com/RobertoDeLaCamara/Cognitive-Intrusion-Detection-System)** | Flagship home-network IDS: 5-engine weighted ensemble (FT-Transformer, Isolation Forest, LSTM Autoencoder, live baseline, rules + threat intel), DNS-level auto-response with rollback, FastAPI, CI/CD. Runs 24/7 on a Raspberry Pi 5. | `Python` `PyTorch` `FastAPI` `Scapy` `Docker` `CI/CD` |
-| [CognitiveNetworkAnomalyDetector](https://github.com/RobertoDeLaCamara/CognitiveNetworkAnomalyDetector) *(archived)* | Triple-engine ensemble: Isolation Forest + LSTM Autoencoder + rule-based. Scapy capture, 18 per-IP features. | `Python` `PyTorch` `Scapy` `ML Tracking` `Streamlit` |
-| [ML-IDS](https://github.com/RobertoDeLaCamara/ML-IDS) *(archived)* | Full-stack ML intrusion detection. Random Forest + Stacking on CIC-IDS2017 (78 features), real-time WebSocket dashboard. | `Python` `FastAPI` `PostgreSQL` `scikit-learn` `ML Tracking` |
-
 ### Neural Network Research
 
 | Project | Description | Stack |
@@ -46,6 +36,16 @@ Three generations of ML-based intrusion detection, each building on the previous
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [Research-Agent](https://github.com/RobertoDeLaCamara/Research-Agent) | Autonomous research agent with 5 personas, 10 parallel sources, multi-source RAG, iterative re-planning, multi-format export. | `Python` `LangGraph` `ChromaDB` `Ollama` `Streamlit` |
+
+### Network Security & Intrusion Detection
+
+Three generations of ML-based intrusion detection, each building on the previous. The first two are archived; their engines live on in CNDS:
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[Cognitive-Intrusion-Detection-System](https://github.com/RobertoDeLaCamara/Cognitive-Intrusion-Detection-System)** | Flagship home-network IDS: 5-engine weighted ensemble (FT-Transformer, Isolation Forest, LSTM Autoencoder, live baseline, rules + threat intel), DNS-level auto-response with rollback, FastAPI, CI/CD. Runs 24/7 on a Raspberry Pi 5. | `Python` `PyTorch` `FastAPI` `Scapy` `Docker` `CI/CD` |
+| [CognitiveNetworkAnomalyDetector](https://github.com/RobertoDeLaCamara/CognitiveNetworkAnomalyDetector) *(archived)* | Triple-engine ensemble: Isolation Forest + LSTM Autoencoder + rule-based. Scapy capture, 18 per-IP features. | `Python` `PyTorch` `Scapy` `ML Tracking` `Streamlit` |
+| [ML-IDS](https://github.com/RobertoDeLaCamara/ML-IDS) *(archived)* | Full-stack ML intrusion detection. Random Forest + Stacking on CIC-IDS2017 (78 features), real-time WebSocket dashboard. | `Python` `FastAPI` `PostgreSQL` `scikit-learn` `ML Tracking` |
 
 ---
 
