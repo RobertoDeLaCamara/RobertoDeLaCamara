@@ -6,6 +6,22 @@ Lifelong curiosity for AI/ML since my university thesis on Hopfield Neural Netwo
 
 ---
 
+### Learning in Public: [ai-lab](https://github.com/RobertoDeLaCamara/ai-lab)
+
+My self-study path through modern AI/ML, one experiment at a time and in the open. Each experiment is a short lesson: questions and predictions written before any code, real runs on my own GPU (including the ones that went wrong), *what surprised me*, and an exercise. Configs are versioned, every run is tracked, and the code is tested in CI.
+
+| Phase | Experiments done |
+|-------|------------------|
+| Lab setup | [hello-lab](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/00-hello-lab) · [reproducibility](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/01-reproducibility) · [mixed precision](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/02-mixed-precision) |
+| LLMs from the inside | [BPE tokenizer](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/06-tokenizer) · [attention from scratch](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/07-attention-from-scratch) · [embeddings vs word2vec](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/08-embeddings) · [nanoGPT-size models and a mini scaling law](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/09-nanogpt-scaling) |
+| Ontologies & knowledge graphs | [curriculum ontology (OWL, SPARQL, SHACL)](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/04-curriculum-ontology) · [ontology reasoning](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/05-ontology-reasoning) |
+
+**Latest finding:** in a small GPT whose embeddings are shared with the output layer, initializing them with standard deviation 1 instead of 0.02 costs 0.7 of loss and leaves them meaningless. With 0.02 they get 21–24 of 29 analogies right, more than word2vec ([experiment 09](https://github.com/RobertoDeLaCamara/ai-lab/tree/main/experiments/09-nanogpt-scaling)).
+
+**Next:** KV cache, LLM evaluation and quantization, then RAG and agents.
+
+---
+
 ### Network Security & Intrusion Detection
 
 Three generations of ML-based intrusion detection, each building on the previous. The first two are archived; their engines live on in CNDS:
