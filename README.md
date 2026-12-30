@@ -1,6 +1,6 @@
 # Roberto de la Camara
 
-**AI/ML Builder | Network Security, Hopfield Networks & Autonomous Agents**
+**Learning AI/ML by doing | LLMs from the inside, Hopfield Networks & Agents**
 
 Lifelong curiosity for AI/ML since my university thesis on Hopfield Neural Networks (1998). I maintain a self-hosted homelab and build open-source projects to explore machine learning, network security, and agentic systems hands-on.
 
